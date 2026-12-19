@@ -15,6 +15,6 @@ jobs:
   - name:
     Check required files run: | 
     test -f README.md || { echo "README.md is missing"; exit 1; }
-    test -f plans.html || { echo "books.csv is missing"; exit 1; }
+    test -f books.csv || { echo "books.csv is missing"; exit 1; }
   - name:
     Build message run: echo "BookNest build passed"
